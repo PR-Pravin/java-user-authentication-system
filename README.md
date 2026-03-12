@@ -71,34 +71,6 @@ private String password = "your_mysql_password";
 
 ---
 
-## 💻 Getting Started
-
-### 1. Clone the Repository
-```bash
-git clone https://github.com/your-username/user-auth-system.git
-cd user-auth-system
-```
-
-### 2. Add MySQL Connector JAR
-Download [MySQL Connector/J](https://dev.mysql.com/downloads/connector/j/) and place it in a `/lib` folder.
-
-### 3. Compile
-```bash
-# Windows
-javac -cp ".;lib/mysql-connector-j-8.x.xx.jar" *.java
-
-# macOS / Linux
-javac -cp ".:lib/mysql-connector-j-8.x.xx.jar" *.java
-```
-
-### 4. Run
-```bash
-# Windows
-java -cp ".;lib/mysql-connector-j-8.x.xx.jar" HomePage
-
-# macOS / Linux
-java -cp ".:lib/mysql-connector-j-8.x.xx.jar" HomePage
-```
 
 ---
 
