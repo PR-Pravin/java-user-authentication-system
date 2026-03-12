@@ -1,0 +1,94 @@
+*******************************************
+*****                                 *****
+=====      Welcome to PN Solutions    =====
+*****                                 *****
+*******************************************
+
+======   USER AUTHENTICATION SYSTEM   =====
+
+		1 Register
+		2 Login
+		3 Exit
+
+Enter Process: 2
+
+*******************************************
+=====            PN Solution          =====
+*******************************************
+
+======      User Registration Page    =====
+
+Enter Name     : Pravin PR
+Enter Email    : pravin@pnsolutions.com
+Enter Username : pravin_pr
+Enter Password : Pr@1234
+
+Registration Successful! :)
+
+Do you want to Login now? (y/n) : y
+
+*******************************************
+=====             PN Solution         =====
+*******************************************
+
+======          Login Page            =====
+
+Enter Username : pravin_pr
+Enter Password : Pr@1234
+
+Login Successful! :)
+
+Welcome, Pravin PR!
+
+=================================
+           USER DASHBOARD
+=================================
+
+	1. View Profile
+	2. Update Profile
+	3. Delete Account
+	4. Logout
+
+Enter Choice: 1
+
+
+--- Your Profile ---
+
+===== USER PROFILE =====
+Name     : Pravin PR
+Email    : pravin@pnsolutions.com
+Username : pravin_pr
+Password : Pr@1234
+========================
+
+--- Update Profile ---
+
+===== UPDATE PROFILE =====
+
+Enter New Name     : Pravin Kumar
+Enter New Email    : pravinkumar@pnsolutions.com
+Enter New Username : pravin_kumar
+Enter New Password : PrK@5678
+
+Profile Updated Successfully!
+
+
+--- Delete Account ---
+
+===== DELETE ACCOUNT =====
+
+Are you sure you want to delete your account? (y/n) : y
+
+Account Deleted Successfully. We're sorry to see you go!
+
+=================================
+           USER DASHBOARD
+=================================
+
+	1. View Profile
+	2. Update Profile
+	3. Delete Account
+
+Enter Choice: 4
+
+Logged out successfully. Goodbye!
